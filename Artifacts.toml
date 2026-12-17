@@ -1,10 +1,10 @@
 [[Bazel]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4d4099ff6b05fc31c8fdc14710cbe4c5a879aba6"
+git-tree-sha1 = "d28fab0253b0cc102dfc4e846cd4aefdae9ac25e"
 libc = "musl"
 os = "linux"
 
     [[Bazel.download]]
-    sha256 = "fb8e3fe7e7688fb24aa57b9eb62f2087a1ff6442d31585e7c508a5e7ffd1f643"
-    url = "https://github.com/JuliaBinaryWrappers/Bazel_jll.jl/releases/download/Bazel-v8.7.0+0/Bazel.v8.7.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "670999488ae601efec03fb0e05da9d8e57ee2963b7c55c40e1b0286d3a0dd2f5"
+    url = "https://github.com/JuliaBinaryWrappers/Bazel_jll.jl/releases/download/Bazel-v8.8.2+0/Bazel.v8.8.2.x86_64-linux-musl-cxx11.tar.gz"
